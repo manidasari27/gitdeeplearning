@@ -1,0 +1,6 @@
+Started by GitHub push by manidasari27
+Running as SYSTEM
+Building in workspace /var/lib/jenkins/workspace/artistserver
+The recommended git tool is: NONE
+using credential 42e11a29-718b-45fa-a906-db495a5d8551
+ > git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/artistserver/.git # timeout=10
