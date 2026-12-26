@@ -1,2 +1,10 @@
 This is ansiblle test over here 
-checking the stash..
+checking the stash
+Seen branch in repository origin/dev
+Seen branch in repository origin/main
+Seen branch in repository origin/master
+Seen 3 remote branches
+ > git show-ref --tags -d # timeout=10
+ > git log --full-history --no-abbrev --format=raw -M -m 64da4c34e60fdb5ca05f9b2670e7c5eb77cf87a0..7cbf7040877a852090d2bc9e0ce30247556578c6 # timeout=10
+Done. Took 0.9 sec
+Changes found..
