@@ -1,0 +1,6 @@
+ git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/artistserver/.git # timeout=10
+Fetching changes from the remote Git repositories
+ > git config remote.origin.url https://github.com/manidasari27/artist-hiring-portal.git # timeout=10
+Fetching upstream changes from https://github.com/manidasari27/artist-hiring-portal.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.50.1'
