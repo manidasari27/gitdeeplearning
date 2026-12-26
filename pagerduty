@@ -1,6 +1,19 @@
+ HEAD
  git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/artistserver/.git # timeout=10
 Fetching changes from the remote Git repositories
  > git config remote.origin.url https://github.com/manidasari27/artist-hiring-portal.git # timeout=10
 Fetching upstream changes from https://github.com/manidasari27/artist-hiring-portal.git
  > git --version # timeout=10
  > git --version # 'git version 2.50.1'
+Seen branch in repository origin/dev
+Seen branch in repository origin/main
+Seen branch in repository origin/master
+Seen 3 remote branches
+ > git show-ref --tags -d # timeout=10
+Checking out Revision 7cbf7040877a852090d2bc9e0ce30247556578c6 (origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 7cbf7040877a852090d2bc9e0ce30247556578c6 # timeout=10
+Commit message: "Update manage.py"
+ > git rev-list --no-walk 64da4c34e60fdb5ca05f9b2670e7c5eb77cf87a0 # timeout=10
+Finished: SUCCESS
+ monitoring
